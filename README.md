@@ -1,1 +1,1 @@
-# selenium-framework
+# Sample-selenium-framework
